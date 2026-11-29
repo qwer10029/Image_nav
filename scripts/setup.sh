@@ -10,8 +10,13 @@ import torch,numpy,scipy,PIL,mujoco
 if not torch.cuda.is_available():raise SystemExit('CUDA-capable PyTorch is required for native Gaussian rendering')
 print('Existing Torch runtime:',torch.__version__,torch.version.cuda)
 PY
-"$GS_PYTHON" -m pip install --target "$GS_ROOT/.deps" --no-deps --upgrade \
- opencv-python-headless==4.11.0.86 gsplat==1.4.0 jaxtyping rich ninja wadler-lindig markdown-it-py mdurl pygments tqdm packaging setuptools
+GS_PACKAGES=(opencv-python-headless==4.11.0.86 gsplat==1.4.0 jaxtyping rich ninja wadler-lindig markdown-it-py mdurl pygments tqdm packaging setuptools)
+if command -v uv >/dev/null 2>&1; then
+  # Compile gsplat against the Torch already in this interpreter.
+  uv pip install --python "$GS_PYTHON" --target "$GS_ROOT/.deps" --no-deps --no-build-isolation --upgrade "${GS_PACKAGES[@]}"
+else
+  "$GS_PYTHON" -m pip install --target "$GS_ROOT/.deps" --no-deps --upgrade "${GS_PACKAGES[@]}"
+fi
 if [[ -z "${GS_NAV_CUDA_HOME:-}" ]];then
  bash "$GS_ROOT/scripts/python.sh" "$GS_ROOT/scripts/install_cuda.py"
 fi

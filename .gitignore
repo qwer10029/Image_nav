@@ -13,3 +13,8 @@ runs/
 .env.*
 !.env.example
 .aws/
+
+# Docker build caches and one-off probe output. Named volumes hold the real cache.
+.docker/
+docker/probe_results.json
+

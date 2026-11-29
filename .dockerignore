@@ -1,0 +1,9 @@
+.venv
+.deps
+.cuda
+.torch_extensions
+assets
+**/__pycache__
+**/*.pyc
+.git
+*.pdf

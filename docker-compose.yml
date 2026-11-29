@@ -1,0 +1,38 @@
+# Browser view of the Go2 simulator: http://localhost:6080/
+# The host folder can stay named Image_nav. Inside the container it is
+# mounted as go2_gs_image_nav, which is the name the launch scripts import.
+# Project name pins the cache volumes. Do not run `docker compose down -v`;
+# that deletes the compiled gsplat cache.
+name: go2-gs-nav
+
+services:
+  sim:
+    build: .
+    image: go2-gs-nav:local
+    gpus: all
+    init: true
+    shm_size: "2gb"
+    ports:
+      - "6080:6080"
+    working_dir: /workspace/go2_gs_image_nav
+    environment:
+      NVIDIA_VISIBLE_DEVICES: all
+      NVIDIA_DRIVER_CAPABILITIES: compute,utility
+      MUJOCO_GL: osmesa
+      GS_NAV_PYTHON: /opt/venv/bin/python
+      GS_NAV_CUDA_HOME: /opt/cuda
+      DISPLAY: ":1"
+      # RTX 4060. Override before the first gsplat compile on another GPU.
+      TORCH_CUDA_ARCH_LIST: "8.9"
+      # First-start gsplat compile. 6 fits this Docker VM; all 20 cores do not.
+      MAX_JOBS: "6"
+    volumes:
+      - .:/workspace/go2_gs_image_nav
+      - go2-deps:/workspace/go2_gs_image_nav/.deps
+      - go2-torch-ext:/workspace/go2_gs_image_nav/.torch_extensions
+      - go2-uv-cache:/root/.cache/uv
+
+volumes:
+  go2-deps:
+  go2-torch-ext:
+  go2-uv-cache:
