@@ -9,6 +9,9 @@ services:
   sim:
     build: .
     image: go2-gs-nav:local
+    # Use the mounted script. The copy inside the image is stale until a rebuild,
+    # and this is what clears the X lock left behind by `docker compose stop`.
+    entrypoint: ["/bin/bash", "/workspace/go2_gs_image_nav/docker/entrypoint.sh"]
     gpus: all
     init: true
     shm_size: "2gb"

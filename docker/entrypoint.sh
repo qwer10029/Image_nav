@@ -36,16 +36,27 @@ cleanup() {
 }
 trap cleanup EXIT INT TERM
 
+# docker compose stop keeps this container's /tmp. The old Xvfb is dead,
+# but /tmp/.X1-lock still names its PID, so the next start refuses display :1.
+display_num="${DISPLAY#:}"
+rm -f "/tmp/.X${display_num}-lock" "/tmp/.X11-unix/X${display_num}"
+
 echo "启动虚拟桌面。浏览器打开 http://localhost:6080/"
 Xvfb "$DISPLAY" -screen 0 1440x900x24 -ac +extension GLX +render -noreset >/tmp/xvfb.log 2>&1 &
 pids+=($!)
+ready=0
 for _ in $(seq 1 50); do
   if xdpyinfo -display "$DISPLAY" >/dev/null 2>&1; then
+    ready=1
     break
   fi
   sleep 0.1
 done
-xdpyinfo -display "$DISPLAY" >/dev/null
+if [[ "$ready" -ne 1 ]]; then
+  echo "虚拟桌面没有起来。Xvfb 日志：" >&2
+  cat /tmp/xvfb.log >&2 || true
+  exit 1
+fi
 openbox >/tmp/openbox.log 2>&1 &
 pids+=($!)
 x11vnc -display "$DISPLAY" -localhost -rfbport 5900 -forever -shared -nopw -xkb -noxdamage >/tmp/x11vnc.log 2>&1 &
