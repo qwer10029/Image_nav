@@ -55,7 +55,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         libosmesa6 \
         libgl1 \
         libglib2.0-0 \
-        libgomp1 
+        libgomp1
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         xvfb \
@@ -65,12 +65,12 @@ RUN apt-get update && apt-get install -y --no-install-recommends \
         openbox \
         x11-utils \
         xdotool \
-        wmctrl 
+        wmctrl
 
 RUN apt-get update && apt-get install -y --no-install-recommends \
         fonts-dejavu-core \
         fonts-wqy-microhei \
-    && fc-cache -f 
+    && fc-cache -f
 
 RUN python3 -m pip install --no-cache-dir -i https://pypi.tuna.tsinghua.edu.cn/simple/ uv
 
