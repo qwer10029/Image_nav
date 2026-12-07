@@ -1,0 +1,1835 @@
+{
+  "mode": "v1_eo_r0",
+  "config": "config/exp_comp_straight_v1_eo_r0.json",
+  "config_sha256": "45cb67a9082c0192",
+  "seeds": [
+    101,
+    102
+  ],
+  "rows": [
+    {
+      "task": "short-00",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 9.8,
+      "planned_m": 3.34,
+      "path_m": 3.05,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.289,
+      "estimated_remaining_m": 0.191,
+      "max_pos_error_m": 0.24,
+      "max_yaw_error_deg": 6.16,
+      "visual": {
+        "accepted": 8,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.525,
+        -2.725,
+        -2.406
+      ],
+      "goal": [
+        -6.675,
+        -2.775,
+        0.0
+      ]
+    },
+    {
+      "task": "short-00",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 9.8,
+      "planned_m": 3.34,
+      "path_m": 3.08,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.28,
+      "estimated_remaining_m": 0.169,
+      "max_pos_error_m": 0.23,
+      "max_yaw_error_deg": 5.97,
+      "visual": {
+        "accepted": 8,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.525,
+        -2.725,
+        -2.406
+      ],
+      "goal": [
+        -6.675,
+        -2.775,
+        0.0
+      ]
+    },
+    {
+      "task": "short-01",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 11.6,
+      "planned_m": 4.0,
+      "path_m": 3.66,
+      "min_clearance_m": 0.539,
+      "actual_remaining_m": 0.297,
+      "estimated_remaining_m": 0.183,
+      "max_pos_error_m": 0.242,
+      "max_yaw_error_deg": 7.28,
+      "visual": {
+        "accepted": 10,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -0.675,
+        -3.025,
+        -2.404
+      ],
+      "goal": [
+        -4.425,
+        -2.925,
+        0.0
+      ]
+    },
+    {
+      "task": "short-01",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 11.6,
+      "planned_m": 4.0,
+      "path_m": 3.61,
+      "min_clearance_m": 0.539,
+      "actual_remaining_m": 0.329,
+      "estimated_remaining_m": 0.212,
+      "max_pos_error_m": 0.25,
+      "max_yaw_error_deg": 7.22,
+      "visual": {
+        "accepted": 10,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -0.675,
+        -3.025,
+        -2.404
+      ],
+      "goal": [
+        -4.425,
+        -2.925,
+        0.0
+      ]
+    },
+    {
+      "task": "short-02",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 12.2,
+      "planned_m": 3.39,
+      "path_m": 3.67,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.319,
+      "estimated_remaining_m": 0.205,
+      "max_pos_error_m": 0.329,
+      "max_yaw_error_deg": 10.61,
+      "visual": {
+        "accepted": 8,
+        "no_match": 0,
+        "rejected": 2
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.525,
+        -2.725,
+        0.316
+      ],
+      "goal": [
+        -0.425,
+        -3.125,
+        0.0
+      ]
+    },
+    {
+      "task": "short-02",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 11.8,
+      "planned_m": 3.39,
+      "path_m": 3.61,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.22,
+      "estimated_remaining_m": 0.168,
+      "max_pos_error_m": 0.279,
+      "max_yaw_error_deg": 10.36,
+      "visual": {
+        "accepted": 7,
+        "no_match": 0,
+        "rejected": 3
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.525,
+        -2.725,
+        0.316
+      ],
+      "goal": [
+        -0.425,
+        -3.125,
+        0.0
+      ]
+    },
+    {
+      "task": "short-03",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 8.4,
+      "planned_m": 2.54,
+      "path_m": 2.26,
+      "min_clearance_m": 0.51,
+      "actual_remaining_m": 0.322,
+      "estimated_remaining_m": 0.183,
+      "max_pos_error_m": 0.206,
+      "max_yaw_error_deg": 12.55,
+      "visual": {
+        "accepted": 6,
+        "no_match": 1,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.475,
+        1.325,
+        1.003
+      ],
+      "goal": [
+        -9.875,
+        1.075,
+        0.0
+      ]
+    },
+    {
+      "task": "short-03",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 9.0,
+      "planned_m": 2.54,
+      "path_m": 2.4,
+      "min_clearance_m": 0.51,
+      "actual_remaining_m": 0.185,
+      "estimated_remaining_m": 0.159,
+      "max_pos_error_m": 0.311,
+      "max_yaw_error_deg": 12.6,
+      "visual": {
+        "accepted": 5,
+        "no_match": 0,
+        "rejected": 2
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.475,
+        1.325,
+        1.003
+      ],
+      "goal": [
+        -9.875,
+        1.075,
+        0.0
+      ]
+    },
+    {
+      "task": "short-04",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 13.0,
+      "planned_m": 3.19,
+      "path_m": 3.56,
+      "min_clearance_m": 0.632,
+      "actual_remaining_m": 0.304,
+      "estimated_remaining_m": 0.177,
+      "max_pos_error_m": 0.338,
+      "max_yaw_error_deg": 12.54,
+      "visual": {
+        "accepted": 10,
+        "no_match": 1,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -6.575,
+        -2.675,
+        2.912
+      ],
+      "goal": [
+        -3.575,
+        -2.825,
+        0.0
+      ]
+    },
+    {
+      "task": "short-04",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 13.2,
+      "planned_m": 3.19,
+      "path_m": 3.69,
+      "min_clearance_m": 0.632,
+      "actual_remaining_m": 0.493,
+      "estimated_remaining_m": 0.179,
+      "max_pos_error_m": 0.471,
+      "max_yaw_error_deg": 12.58,
+      "visual": {
+        "accepted": 6,
+        "no_match": 1,
+        "rejected": 4
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -6.575,
+        -2.675,
+        2.912
+      ],
+      "goal": [
+        -3.575,
+        -2.825,
+        0.0
+      ]
+    },
+    {
+      "task": "short-05",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 10.4,
+      "planned_m": 3.08,
+      "path_m": 2.69,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.299,
+      "estimated_remaining_m": 0.167,
+      "max_pos_error_m": 0.278,
+      "max_yaw_error_deg": 10.72,
+      "visual": {
+        "accepted": 8,
+        "no_match": 1,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.525,
+        -3.625,
+        -1.284
+      ],
+      "goal": [
+        -6.125,
+        -2.475,
+        0.0
+      ]
+    },
+    {
+      "task": "short-05",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 10.23,
+      "planned_m": 3.08,
+      "path_m": 2.66,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.323,
+      "estimated_remaining_m": 0.205,
+      "max_pos_error_m": 0.255,
+      "max_yaw_error_deg": 10.6,
+      "visual": {
+        "accepted": 8,
+        "no_match": 1,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.525,
+        -3.625,
+        -1.284
+      ],
+      "goal": [
+        -6.125,
+        -2.475,
+        0.0
+      ]
+    },
+    {
+      "task": "short-06",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 12.6,
+      "planned_m": 3.35,
+      "path_m": 3.78,
+      "min_clearance_m": 0.8,
+      "actual_remaining_m": 0.367,
+      "estimated_remaining_m": 0.204,
+      "max_pos_error_m": 0.397,
+      "max_yaw_error_deg": 11.26,
+      "visual": {
+        "accepted": 6,
+        "no_match": 1,
+        "rejected": 4
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -6.075,
+        -2.875,
+        -2.002
+      ],
+      "goal": [
+        -2.825,
+        -3.025,
+        0.0
+      ]
+    },
+    {
+      "task": "short-06",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 12.4,
+      "planned_m": 3.35,
+      "path_m": 3.69,
+      "min_clearance_m": 0.8,
+      "actual_remaining_m": 0.274,
+      "estimated_remaining_m": 0.19,
+      "max_pos_error_m": 0.275,
+      "max_yaw_error_deg": 11.35,
+      "visual": {
+        "accepted": 6,
+        "no_match": 1,
+        "rejected": 3
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -6.075,
+        -2.875,
+        -2.002
+      ],
+      "goal": [
+        -2.825,
+        -3.025,
+        0.0
+      ]
+    },
+    {
+      "task": "short-07",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 11.8,
+      "planned_m": 3.29,
+      "path_m": 3.76,
+      "min_clearance_m": 0.502,
+      "actual_remaining_m": 0.462,
+      "estimated_remaining_m": 0.172,
+      "max_pos_error_m": 0.426,
+      "max_yaw_error_deg": 5.29,
+      "visual": {
+        "accepted": 5,
+        "no_match": 0,
+        "rejected": 5
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.625,
+        -3.475,
+        0.497
+      ],
+      "goal": [
+        -2.475,
+        -3.125,
+        0.0
+      ]
+    },
+    {
+      "task": "short-07",
+      "bin": "short",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 11.8,
+      "planned_m": 3.29,
+      "path_m": 3.75,
+      "min_clearance_m": 0.502,
+      "actual_remaining_m": 0.448,
+      "estimated_remaining_m": 0.181,
+      "max_pos_error_m": 0.412,
+      "max_yaw_error_deg": 5.29,
+      "visual": {
+        "accepted": 6,
+        "no_match": 0,
+        "rejected": 4
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.625,
+        -3.475,
+        0.497
+      ],
+      "goal": [
+        -2.475,
+        -3.125,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-00",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 18.8,
+      "planned_m": 5.77,
+      "path_m": 5.57,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.208,
+      "estimated_remaining_m": 0.201,
+      "max_pos_error_m": 0.245,
+      "max_yaw_error_deg": 12.15,
+      "visual": {
+        "accepted": 14,
+        "no_match": 2,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -9.025,
+        -2.675,
+        0.715
+      ],
+      "goal": [
+        -10.625,
+        1.425,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-00",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 18.8,
+      "planned_m": 5.77,
+      "path_m": 5.56,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.227,
+      "estimated_remaining_m": 0.188,
+      "max_pos_error_m": 0.249,
+      "max_yaw_error_deg": 12.29,
+      "visual": {
+        "accepted": 15,
+        "no_match": 1,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -9.025,
+        -2.675,
+        0.715
+      ],
+      "goal": [
+        -10.625,
+        1.425,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-01",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 14.8,
+      "planned_m": 4.72,
+      "path_m": 4.78,
+      "min_clearance_m": 0.6,
+      "actual_remaining_m": 0.191,
+      "estimated_remaining_m": 0.205,
+      "max_pos_error_m": 0.258,
+      "max_yaw_error_deg": 5.58,
+      "visual": {
+        "accepted": 13,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.525,
+        1.025,
+        -0.013
+      ],
+      "goal": [
+        -1.175,
+        0.125,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-01",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 15.0,
+      "planned_m": 4.72,
+      "path_m": 4.76,
+      "min_clearance_m": 0.6,
+      "actual_remaining_m": 0.189,
+      "estimated_remaining_m": 0.218,
+      "max_pos_error_m": 0.25,
+      "max_yaw_error_deg": 5.57,
+      "visual": {
+        "accepted": 13,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.525,
+        1.025,
+        -0.013
+      ],
+      "goal": [
+        -1.175,
+        0.125,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-02",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 20.2,
+      "planned_m": 6.32,
+      "path_m": 6.41,
+      "min_clearance_m": 0.7,
+      "actual_remaining_m": 0.105,
+      "estimated_remaining_m": 0.167,
+      "max_pos_error_m": 0.534,
+      "max_yaw_error_deg": 11.73,
+      "visual": {
+        "accepted": 11,
+        "no_match": 1,
+        "rejected": 5
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.775,
+        -2.975,
+        1.552
+      ],
+      "goal": [
+        -9.975,
+        -2.775,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-02",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 20.0,
+      "planned_m": 6.32,
+      "path_m": 6.34,
+      "min_clearance_m": 0.7,
+      "actual_remaining_m": 0.106,
+      "estimated_remaining_m": 0.2,
+      "max_pos_error_m": 0.523,
+      "max_yaw_error_deg": 13.26,
+      "visual": {
+        "accepted": 11,
+        "no_match": 1,
+        "rejected": 5
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.775,
+        -2.975,
+        1.552
+      ],
+      "goal": [
+        -9.975,
+        -2.775,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-03",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 13.6,
+      "planned_m": 4.22,
+      "path_m": 3.85,
+      "min_clearance_m": 0.602,
+      "actual_remaining_m": 0.241,
+      "estimated_remaining_m": 0.179,
+      "max_pos_error_m": 0.252,
+      "max_yaw_error_deg": 12.4,
+      "visual": {
+        "accepted": 11,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -4.375,
+        0.425,
+        0.324
+      ],
+      "goal": [
+        -8.075,
+        1.675,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-03",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 13.4,
+      "planned_m": 4.22,
+      "path_m": 3.84,
+      "min_clearance_m": 0.602,
+      "actual_remaining_m": 0.254,
+      "estimated_remaining_m": 0.178,
+      "max_pos_error_m": 0.255,
+      "max_yaw_error_deg": 12.48,
+      "visual": {
+        "accepted": 11,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -4.375,
+        0.425,
+        0.324
+      ],
+      "goal": [
+        -8.075,
+        1.675,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-04",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 14.4,
+      "planned_m": 4.21,
+      "path_m": 3.86,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.279,
+      "estimated_remaining_m": 0.207,
+      "max_pos_error_m": 0.235,
+      "max_yaw_error_deg": 12.45,
+      "visual": {
+        "accepted": 10,
+        "no_match": 2,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.725,
+        -3.275,
+        -0.246
+      ],
+      "goal": [
+        -7.525,
+        -2.275,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-04",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 14.0,
+      "planned_m": 4.21,
+      "path_m": 3.87,
+      "min_clearance_m": 0.522,
+      "actual_remaining_m": 0.316,
+      "estimated_remaining_m": 0.217,
+      "max_pos_error_m": 0.225,
+      "max_yaw_error_deg": 12.63,
+      "visual": {
+        "accepted": 10,
+        "no_match": 2,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -3.725,
+        -3.275,
+        -0.246
+      ],
+      "goal": [
+        -7.525,
+        -2.275,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-05",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 15.4,
+      "planned_m": 4.05,
+      "path_m": 4.6,
+      "min_clearance_m": 0.55,
+      "actual_remaining_m": 0.508,
+      "estimated_remaining_m": 0.22,
+      "max_pos_error_m": 0.526,
+      "max_yaw_error_deg": 13.35,
+      "visual": {
+        "accepted": 6,
+        "no_match": 1,
+        "rejected": 6
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.125,
+        -2.925,
+        2.074
+      ],
+      "goal": [
+        -3.175,
+        -2.775,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-05",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 15.2,
+      "planned_m": 4.05,
+      "path_m": 4.44,
+      "min_clearance_m": 0.55,
+      "actual_remaining_m": 0.351,
+      "estimated_remaining_m": 0.182,
+      "max_pos_error_m": 0.363,
+      "max_yaw_error_deg": 11.76,
+      "visual": {
+        "accepted": 11,
+        "no_match": 1,
+        "rejected": 1
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.125,
+        -2.925,
+        2.074
+      ],
+      "goal": [
+        -3.175,
+        -2.775,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-06",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 13.6,
+      "planned_m": 4.18,
+      "path_m": 4.36,
+      "min_clearance_m": 0.65,
+      "actual_remaining_m": 0.304,
+      "estimated_remaining_m": 0.168,
+      "max_pos_error_m": 0.259,
+      "max_yaw_error_deg": 8.92,
+      "visual": {
+        "accepted": 11,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.625,
+        0.725,
+        -0.784
+      ],
+      "goal": [
+        -1.775,
+        0.025,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-06",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 13.4,
+      "planned_m": 4.18,
+      "path_m": 4.31,
+      "min_clearance_m": 0.65,
+      "actual_remaining_m": 0.259,
+      "estimated_remaining_m": 0.203,
+      "max_pos_error_m": 0.246,
+      "max_yaw_error_deg": 8.91,
+      "visual": {
+        "accepted": 11,
+        "no_match": 0,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.625,
+        0.725,
+        -0.784
+      ],
+      "goal": [
+        -1.775,
+        0.025,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-07",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 18.6,
+      "planned_m": 5.72,
+      "path_m": 5.45,
+      "min_clearance_m": 0.602,
+      "actual_remaining_m": 0.178,
+      "estimated_remaining_m": 0.215,
+      "max_pos_error_m": 0.307,
+      "max_yaw_error_deg": 12.59,
+      "visual": {
+        "accepted": 12,
+        "no_match": 3,
+        "rejected": 1
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.875,
+        -3.325,
+        -0.221
+      ],
+      "goal": [
+        -10.925,
+        -1.925,
+        0.0
+      ]
+    },
+    {
+      "task": "medium-07",
+      "bin": "medium",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 18.4,
+      "planned_m": 5.72,
+      "path_m": 5.53,
+      "min_clearance_m": 0.602,
+      "actual_remaining_m": 0.112,
+      "estimated_remaining_m": 0.17,
+      "max_pos_error_m": 0.343,
+      "max_yaw_error_deg": 12.49,
+      "visual": {
+        "accepted": 11,
+        "no_match": 3,
+        "rejected": 2
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.875,
+        -3.325,
+        -0.221
+      ],
+      "goal": [
+        -10.925,
+        -1.925,
+        0.0
+      ]
+    },
+    {
+      "task": "long-00",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "timeout",
+      "reason": "horizon 82s",
+      "raw_status": "timeout",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 82.2,
+      "planned_m": 9.33,
+      "path_m": 8.21,
+      "min_clearance_m": 0.604,
+      "actual_remaining_m": 1.34,
+      "estimated_remaining_m": 1.969,
+      "max_pos_error_m": 1.525,
+      "max_yaw_error_deg": 12.28,
+      "visual": {
+        "accepted": 2,
+        "no_match": 51,
+        "rejected": 20
+      },
+      "contact": true,
+      "fallen": false,
+      "start": [
+        -1.775,
+        -3.725,
+        -1.499
+      ],
+      "goal": [
+        -10.625,
+        -2.875,
+        0.0
+      ]
+    },
+    {
+      "task": "long-00",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "timeout",
+      "reason": "horizon 82s",
+      "raw_status": "timeout",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 82.2,
+      "planned_m": 9.33,
+      "path_m": 8.16,
+      "min_clearance_m": 0.604,
+      "actual_remaining_m": 1.123,
+      "estimated_remaining_m": 1.584,
+      "max_pos_error_m": 1.127,
+      "max_yaw_error_deg": 12.11,
+      "visual": {
+        "accepted": 6,
+        "no_match": 1,
+        "rejected": 66
+      },
+      "contact": true,
+      "fallen": false,
+      "start": [
+        -1.775,
+        -3.725,
+        -1.499
+      ],
+      "goal": [
+        -10.625,
+        -2.875,
+        0.0
+      ]
+    },
+    {
+      "task": "long-01",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "timeout",
+      "reason": "horizon 87s",
+      "raw_status": "timeout",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 87.0,
+      "planned_m": 10.05,
+      "path_m": 8.22,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 2.176,
+      "estimated_remaining_m": 2.516,
+      "max_pos_error_m": 0.681,
+      "max_yaw_error_deg": 11.36,
+      "visual": {
+        "accepted": 11,
+        "no_match": 9,
+        "rejected": 57
+      },
+      "contact": true,
+      "fallen": false,
+      "start": [
+        -3.825,
+        -2.825,
+        1.996
+      ],
+      "goal": [
+        -10.575,
+        0.375,
+        0.0
+      ]
+    },
+    {
+      "task": "long-01",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 34.2,
+      "planned_m": 10.05,
+      "path_m": 10.57,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.442,
+      "estimated_remaining_m": 0.205,
+      "max_pos_error_m": 0.622,
+      "max_yaw_error_deg": 10.43,
+      "visual": {
+        "accepted": 14,
+        "no_match": 4,
+        "rejected": 12
+      },
+      "contact": true,
+      "fallen": false,
+      "start": [
+        -3.825,
+        -2.825,
+        1.996
+      ],
+      "goal": [
+        -10.575,
+        0.375,
+        0.0
+      ]
+    },
+    {
+      "task": "long-02",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 30.0,
+      "planned_m": 9.25,
+      "path_m": 9.9,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.714,
+      "estimated_remaining_m": 0.175,
+      "max_pos_error_m": 0.682,
+      "max_yaw_error_deg": 10.96,
+      "visual": {
+        "accepted": 5,
+        "no_match": 2,
+        "rejected": 19
+      },
+      "contact": true,
+      "fallen": false,
+      "start": [
+        -8.175,
+        -2.925,
+        3.011
+      ],
+      "goal": [
+        -7.525,
+        1.475,
+        0.0
+      ]
+    },
+    {
+      "task": "long-02",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 27.8,
+      "planned_m": 9.25,
+      "path_m": 9.06,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.315,
+      "estimated_remaining_m": 0.204,
+      "max_pos_error_m": 0.315,
+      "max_yaw_error_deg": 6.57,
+      "visual": {
+        "accepted": 22,
+        "no_match": 1,
+        "rejected": 1
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -8.175,
+        -2.925,
+        3.011
+      ],
+      "goal": [
+        -7.525,
+        1.475,
+        0.0
+      ]
+    },
+    {
+      "task": "long-03",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 35.2,
+      "planned_m": 11.73,
+      "path_m": 11.67,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.631,
+      "estimated_remaining_m": 0.186,
+      "max_pos_error_m": 0.664,
+      "max_yaw_error_deg": 8.85,
+      "visual": {
+        "accepted": 20,
+        "no_match": 3,
+        "rejected": 8
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -5.075,
+        0.675,
+        -2.818
+      ],
+      "goal": [
+        -8.225,
+        -2.725,
+        0.0
+      ]
+    },
+    {
+      "task": "long-03",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "timeout",
+      "reason": "horizon 98s",
+      "raw_status": "timeout",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 98.23,
+      "planned_m": 11.73,
+      "path_m": 7.18,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 3.765,
+      "estimated_remaining_m": 3.362,
+      "max_pos_error_m": 0.784,
+      "max_yaw_error_deg": 8.98,
+      "visual": {
+        "accepted": 8,
+        "no_match": 69,
+        "rejected": 10
+      },
+      "contact": true,
+      "fallen": false,
+      "start": [
+        -5.075,
+        0.675,
+        -2.818
+      ],
+      "goal": [
+        -8.225,
+        -2.725,
+        0.0
+      ]
+    },
+    {
+      "task": "long-04",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 37.2,
+      "planned_m": 11.84,
+      "path_m": 12.14,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.905,
+      "estimated_remaining_m": 0.207,
+      "max_pos_error_m": 0.955,
+      "max_yaw_error_deg": 12.23,
+      "visual": {
+        "accepted": 19,
+        "no_match": 1,
+        "rejected": 12
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -10.325,
+        -2.675,
+        -2.677
+      ],
+      "goal": [
+        -2.975,
+        0.375,
+        0.0
+      ]
+    },
+    {
+      "task": "long-04",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 37.0,
+      "planned_m": 11.84,
+      "path_m": 12.14,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.927,
+      "estimated_remaining_m": 0.186,
+      "max_pos_error_m": 0.942,
+      "max_yaw_error_deg": 12.36,
+      "visual": {
+        "accepted": 19,
+        "no_match": 1,
+        "rejected": 12
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -10.325,
+        -2.675,
+        -2.677
+      ],
+      "goal": [
+        -2.975,
+        0.375,
+        0.0
+      ]
+    },
+    {
+      "task": "long-05",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 26.0,
+      "planned_m": 7.12,
+      "path_m": 8.09,
+      "min_clearance_m": 0.765,
+      "actual_remaining_m": 1.246,
+      "estimated_remaining_m": 0.16,
+      "max_pos_error_m": 1.269,
+      "max_yaw_error_deg": 12.93,
+      "visual": {
+        "accepted": 5,
+        "no_match": 3,
+        "rejected": 15
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.525,
+        -2.525,
+        2.355
+      ],
+      "goal": [
+        -0.925,
+        -3.775,
+        0.0
+      ]
+    },
+    {
+      "task": "long-05",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 25.6,
+      "planned_m": 7.12,
+      "path_m": 7.8,
+      "min_clearance_m": 0.765,
+      "actual_remaining_m": 0.861,
+      "estimated_remaining_m": 0.212,
+      "max_pos_error_m": 0.899,
+      "max_yaw_error_deg": 12.92,
+      "visual": {
+        "accepted": 8,
+        "no_match": 2,
+        "rejected": 12
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.525,
+        -2.525,
+        2.355
+      ],
+      "goal": [
+        -0.925,
+        -3.775,
+        0.0
+      ]
+    },
+    {
+      "task": "long-06",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": true,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 25.8,
+      "planned_m": 8.21,
+      "path_m": 7.91,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.175,
+      "estimated_remaining_m": 0.215,
+      "max_pos_error_m": 0.249,
+      "max_yaw_error_deg": 12.54,
+      "visual": {
+        "accepted": 21,
+        "no_match": 1,
+        "rejected": 0
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.525,
+        -2.325,
+        -0.384
+      ],
+      "goal": [
+        -9.175,
+        1.175,
+        0.0
+      ]
+    },
+    {
+      "task": "long-06",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "reached",
+      "reason": null,
+      "raw_status": "reached",
+      "success": true,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 26.4,
+      "planned_m": 8.21,
+      "path_m": 8.05,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.286,
+      "estimated_remaining_m": 0.204,
+      "max_pos_error_m": 0.323,
+      "max_yaw_error_deg": 12.53,
+      "visual": {
+        "accepted": 18,
+        "no_match": 2,
+        "rejected": 3
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -7.525,
+        -2.325,
+        -0.384
+      ],
+      "goal": [
+        -9.175,
+        1.175,
+        0.0
+      ]
+    },
+    {
+      "task": "long-07",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 101,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 29.2,
+      "planned_m": 9.6,
+      "path_m": 9.88,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 1.031,
+      "estimated_remaining_m": 0.176,
+      "max_pos_error_m": 0.992,
+      "max_yaw_error_deg": 9.2,
+      "visual": {
+        "accepted": 9,
+        "no_match": 3,
+        "rejected": 13
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -8.575,
+        1.325,
+        2.693
+      ],
+      "goal": [
+        -6.775,
+        -2.375,
+        0.0
+      ]
+    },
+    {
+      "task": "long-07",
+      "bin": "long",
+      "mode": "v1_eo_r0",
+      "sensor_seed": 102,
+      "status": "failed",
+      "reason": "arrival_outside_goal_radius",
+      "raw_status": "reached",
+      "success": false,
+      "success_strict": false,
+      "goal_radius_m": 0.35,
+      "stopping_radius_m": 0.22,
+      "elapsed_s": 29.6,
+      "planned_m": 9.6,
+      "path_m": 9.86,
+      "min_clearance_m": 0.35,
+      "actual_remaining_m": 0.928,
+      "estimated_remaining_m": 0.205,
+      "max_pos_error_m": 0.911,
+      "max_yaw_error_deg": 8.79,
+      "visual": {
+        "accepted": 9,
+        "no_match": 3,
+        "rejected": 14
+      },
+      "contact": false,
+      "fallen": false,
+      "start": [
+        -8.575,
+        1.325,
+        2.693
+      ],
+      "goal": [
+        -6.775,
+        -2.375,
+        0.0
+      ]
+    }
+  ]
+}

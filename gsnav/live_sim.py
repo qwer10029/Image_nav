@@ -35,7 +35,8 @@ class Session:
         task = self.scene.tasks(seed, case + 1)[case] if start is None or preset_goal else None
         self.plant = Go2Plant(self.scene.map, task["start"] if start is None else start)
         self.navigator = TemporalNavigator(self.config, self.scene.root, self.scene.renderer)
-        self.navigator.policy.seed = config["gsnav"]["inference"]["seed"] + self.seed
+        if self.navigator.policy is not None:
+            self.navigator.policy.seed = config["gsnav"]["inference"]["seed"] + self.seed
         self.control_period = 1. / config["rates"]["control_hz"]
         self.sensor_interval = round(config["rates"]["control_hz"] / config["rates"]["sensor_hz"])
         self.sensors = FieldSensors(self.scene.K, config["gsnav"]["sim2real"], self.seed)
@@ -211,8 +212,8 @@ def main(argv=None):
     if args.case < 0:
         parser.error("case must be nonnegative")
     config = load_config(args.config)
-    if config["local_policy"]["backend"] != "temporal":
-        parser.error("a temporal image-navigation checkpoint is required")
+    if config["local_policy"]["backend"] not in ("temporal", "straight"):
+        parser.error("unsupported local_policy backend")
     if not args.headless:
         # Tk catches KeyboardInterrupt raised inside callbacks. Let the OS
         # interrupt this desktop process even during rendering or loading.

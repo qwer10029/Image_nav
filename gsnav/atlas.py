@@ -149,8 +149,10 @@ class HybridDatabase:
         estimate=self.localize(rgb,K)
         if not self.refine_goal or isinstance(estimate,RenderPose):return estimate
         try:
-            return self.atlas.localize(rgb,K,prior=estimate.T_navigation_camera,
+            refined=self.atlas.localize(rgb,K,prior=estimate.T_navigation_camera,
                 refinement_evaluations=self.atlas.config['gsnav']['localization']['refinement_evaluations'])
+            refined.inliers=int(getattr(estimate,'inliers',0))
+            return refined
         except ValueError:
             return estimate
     def localize_frame(self,frame,*,prior=None):
@@ -173,7 +175,10 @@ class HybridDatabase:
                 if maximum is None:raise
                 return self.atlas.localize(rgb,K,candidates=maximum,depth_m=depth_m,valid=valid)
         if self.refine_sparse and (prior is None or self.refine_tracking):
-            try:return self.atlas.localize(rgb,K,prior=estimate.T_navigation_camera)
+            try:
+                refined=self.atlas.localize(rgb,K,prior=estimate.T_navigation_camera)
+                refined.inliers=int(getattr(estimate,'inliers',0))
+                return refined
             except ValueError:pass
         return estimate
 

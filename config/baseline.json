@@ -52,7 +52,7 @@
   "rates": {
     "control_hz": 30.0,
     "sensor_hz": 5.0,
-    "visual_hz": 1.0
+    "visual_hz": 2.0
   },
   "simulation": {
     "visual_delay_s": 0.15
@@ -61,7 +61,7 @@
     "backend": "static"
   },
   "local_policy": {
-    "backend": "temporal",
+    "backend": "straight",
     "device": "cuda",
     "lookahead_m": 0.9,
     "subgoal_refresh_m": 0.25,

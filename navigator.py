@@ -18,12 +18,15 @@ class ImageGoal:
 
 class PoseTracker:
     """SE(2) EKF: onboard odometry predicts, verified image poses correct."""
-    def __init__(self,T_base_camera):
+    def __init__(self,T_base_camera,*,mode='tuned',reanchor=True):
         self.T_base_camera=np.asarray(T_base_camera)
+        self.mode=mode
+        self.reanchor=reanchor
         self.x=self.P=self.last_odometry=None
         self.epoch=None
+        self.rejected_streak=0
 
-    def reset(self):self.x=self.P=self.last_odometry=None
+    def reset(self):self.x=self.P=self.last_odometry=None;self.rejected_streak=0
 
     def predict(self,T_odometry_base,epoch):
         odom=np.asarray(T_odometry_base,float)
@@ -37,7 +40,10 @@ class PoseTracker:
         self.x[2]=float(wrap(yaw+math.atan2(delta[1,0],delta[0,0])))
         F=np.eye(3);F[0,2]=-s*dx-c*dy;F[1,2]=c*dx-s*dy
         distance=math.hypot(dx,dy);angle=abs(math.atan2(delta[1,0],delta[0,0]))
-        Q=np.diag([.03**2*distance+.001**2]*2+[.04**2*angle+.001**2])
+        if self.mode=='original':
+            Q=np.diag([.03**2*distance+.001**2]*2+[.04**2*angle+.001**2])
+        else:
+            Q=np.diag([.15**2*distance+.01**2]*2+[.08**2*angle+.02**2*distance+.005**2])
         self.P=F@self.P@F.T+Q;self.last_odometry=odom.copy()
         return self.x.copy()
 
@@ -48,10 +54,13 @@ class PoseTracker:
         base=base@inverse(T_odometry_base)@self.last_odometry
         return np.r_[base[:2,3],math.atan2(base[1,0],base[0,0])]
 
-    @staticmethod
-    def measurement_covariance(estimate):
-        position_sigma=float(getattr(estimate,'position_sigma_m',.05))
-        yaw_sigma=float(getattr(estimate,'yaw_sigma_rad',.04))
+    def measurement_covariance(self,estimate):
+        if self.mode=='original':
+            position_sigma=float(getattr(estimate,'position_sigma_m',.05))
+            yaw_sigma=float(getattr(estimate,'yaw_sigma_rad',.04))
+        else:
+            position_sigma=float(getattr(estimate,'position_sigma_m',.12))
+            yaw_sigma=float(getattr(estimate,'yaw_sigma_rad',.10))
         return np.diag([position_sigma**2,position_sigma**2,yaw_sigma**2])
 
     def correct(self,estimate,T_odometry_base,epoch):
@@ -64,7 +73,15 @@ class PoseTracker:
         error=measurement-self.x;error[2]=float(wrap(error[2]))
         S=self.P+R
         # Standard 99% chi-square innovation test (3 degrees of freedom).
-        if error@np.linalg.solve(S,error)>11.345:return False
+        if error@np.linalg.solve(S,error)>11.345:
+            if self.reanchor:
+                self.rejected_streak+=1
+                # Repeated rejections with enough inliers: re-anchor to break lock-out.
+                if self.rejected_streak>=3 and getattr(estimate,'inliers',0)>=25:
+                    self.x=measurement;self.P=R.copy();self.rejected_streak=0
+                    return True
+            return False
+        self.rejected_streak=0
         gain=np.linalg.solve(S.T,self.P.T).T
         self.x+=gain@error;self.x[2]=float(wrap(self.x[2]))
         I=np.eye(3)-gain;self.P=I@self.P@I.T+gain@R@gain.T
@@ -76,10 +93,10 @@ class PoseTracker:
 
 
 class ImageGoalNavigator:
-    def __init__(self,prepared,T_base_camera,robot,decision=None):
+    def __init__(self,prepared,T_base_camera,robot,decision=None,tracker_options=None):
         self.database=VisualDatabase(str(prepared)+'/views')
         self.map=NavigationMap.load(str(prepared)+'/navigation.npz')
-        self.tracker=PoseTracker(T_base_camera)
+        self.tracker=PoseTracker(T_base_camera,**(tracker_options or {}))
         self.robot=robot
         self.decision=decision or {'backend':'static'}
         self.goal=self.follower=self.route=None

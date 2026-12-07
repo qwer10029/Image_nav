@@ -18,14 +18,21 @@ def load_config(path=DEFAULT_CONFIG):
     data['decision']=decision
     if 'local_policy' in data:
         local=data['local_policy']
-        if local['backend']!='temporal':
-            raise ValueError('baseline requires a temporal local policy')
+        if local['backend'] not in ('temporal','straight'):
+            raise ValueError('unsupported local policy backend')
         local['checkpoint']=str(NAVIGATION_POLICY)
         if not (.3 <= local['lookahead_m'] <= 1.4 and .05 <= local['subgoal_refresh_m'] <= .5):
             raise ValueError('invalid visual subgoal distance / refresh distance')
         stopping_radius=local.get('stopping_radius_m',data['robot']['goal_radius_m'])
         if not math.isfinite(stopping_radius) or stopping_radius<=0:
             raise ValueError('positive finite stopping radius required')
+    ekf=data.setdefault('ekf',{})
+    if not isinstance(ekf,dict) or set(ekf)-{'mode','reanchor'}:
+        raise ValueError('ekf accepts only mode and reanchor')
+    if ekf.setdefault('mode','tuned') not in ('original','tuned'):
+        raise ValueError('unsupported EKF mode')
+    if not isinstance(ekf.setdefault('reanchor',True),bool):
+        raise ValueError('ekf.reanchor must be boolean')
     route_prior=data.get('gsnav',{}).get('route_action_prior')
     if route_prior is not None and (set(route_prior)!={'horizon_s','weight'} or
             not all(math.isfinite(value) and value>0 for value in route_prior.values())):

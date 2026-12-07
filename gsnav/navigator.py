@@ -3,6 +3,7 @@ from dataclasses import replace
 from types import SimpleNamespace
 import numpy as np
 from scipy.ndimage import label
+from ..control import RouteFollower
 from ..navigator import ImageGoalNavigator
 from .guide import VisualGuide
 from .model import TemporalPolicy
@@ -12,7 +13,8 @@ from .selection import choose
 class TemporalNavigator(ImageGoalNavigator):
     def __init__(self, config, scene_root, renderer):
         from ..configuration import rig, intrinsics
-        super().__init__(scene_root, rig(config), config['robot'], {'backend': 'static'})
+        super().__init__(scene_root, rig(config), config['robot'], {'backend': 'static'},
+                         tracker_options=config.get('ekf'))
         self.config = config; self.renderer = renderer; self.K = intrinsics(config)
         if config['gsnav'].get('localization',{}).get('gaussian_atlas',False):
             from .atlas import GaussianAtlas,HybridDatabase
@@ -24,9 +26,11 @@ class TemporalNavigator(ImageGoalNavigator):
                 refine_goal=options.get('refine_goal',False))
         self.guide = VisualGuide(self.map, config)
         self.components,_=label(self.map.free)
-        self.policy = TemporalPolicy(config['local_policy']['checkpoint'], robot=config['robot'],
-                                      camera=config['camera'], device=config['local_policy']['device'],
-                                      inference=config['gsnav'].get('inference'))
+        self.backend = config['local_policy']['backend']
+        self.policy = None if self.backend == 'straight' else TemporalPolicy(
+            config['local_policy']['checkpoint'], robot=config['robot'],
+            camera=config['camera'], device=config['local_policy']['device'],
+            inference=config['gsnav'].get('inference'))
         from ..geometry import pose
         cell=np.argwhere(self.map.free)[0];xy=self.map.world(cell);camera=config['camera']
         self.renderer.render(pose(*xy,0.,z=camera['body_height_m'])@rig(config),self.K,camera['width'],camera['height'])
@@ -49,9 +53,20 @@ class TemporalNavigator(ImageGoalNavigator):
         if self.components[tuple(self.map.cells(self.goal.navigation_position_xy))]!=component:
             self.goal=replace(self.goal,navigation_position_xy=points[nearest])
         self.route = self.guide.planner.path(self.tracker.x[:2], self.goal.navigation_position_xy)
-        self.guide.reset(); self.policy.reset(); self.last_key = None
+        self.guide.reset()
+        if self.policy is not None:
+            self.policy.reset()
+        self.last_key = None
         self.last_command = np.zeros(2)
-        self.follower = SimpleNamespace(completed=False)
+        if getattr(self,'backend','temporal') == 'straight':
+            self.follower = RouteFollower(
+                self.route,
+                maximum_speed=self.robot['maximum_speed'],
+                maximum_turn=self.robot['maximum_turn'],
+                goal_radius_m=self.stopping_radius,
+                lookahead_m=self.config['local_policy']['lookahead_m'])
+        else:
+            self.follower = SimpleNamespace(completed=False)
         return self.route
 
     def observe_rgbd(self, frame):
@@ -62,6 +77,8 @@ class TemporalNavigator(ImageGoalNavigator):
 
     def reference(self):
         if self.frame is None or self.follower is None or self.tracker.x is None: return np.zeros(2)
+        if getattr(self,'backend','temporal') == 'straight':
+            return self.follower.reference(self.tracker.x)
         stopping_radius=getattr(self,'stopping_radius',self.robot['goal_radius_m'])
         if np.linalg.norm(self.tracker.x[:2]-self.goal.navigation_position_xy) <= stopping_radius:
             self.follower.completed = True
